@@ -2,6 +2,8 @@
 
 A simple digital banking Android application that allows viewing customer lists, inspecting account details, resolving bank details via IFSC, and completing KYC verification by capturing a selfie image.
 
+Demo Video Link : https://drive.google.com/file/d/1hEe99pZMsm_CR17yE-7qeq3sJ2oE8UBN/view?usp=sharing
+
 ## Project Information
 
 * **Language:** Kotlin
